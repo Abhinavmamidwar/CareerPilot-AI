@@ -1,0 +1,21 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Generated resumes & exports
+output/
+
+# User credentials, private profiles, and local SQLite database
+data/applications.db
+data/applications.db-*
+data/master_profile.json
+data/profiles/
+
+# Secrets & environment files
+.env
+.env.*
+.streamlit/secrets.toml
